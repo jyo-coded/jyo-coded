@@ -1,6 +1,6 @@
 """Find the repo jyo-coded most recently pushed to (excluding the profile repo),
 render pins/latest.svg and point the README link at it. Run by the workflow."""
-import json, os, re, urllib.request
+import json, os, re, time, urllib.request
 from pathlib import Path
 from make_pin_cards import card, ROOT
 
@@ -36,7 +36,7 @@ def main():
     label = r["name"] if r["owner"]["login"].lower() == USER.lower() else full
     (ROOT / "pins" / "latest.svg").write_text(
         card(label, r.get("language") or "—", r.get("description") or "", fork), encoding="utf-8")
-    block = (f'<!-- LATEST:START -->\n<a href="{r["html_url"]}"><img src="./pins/latest.svg" '
+    block = (f'<!-- LATEST:START -->\n<a href="{r["html_url"]}"><img src="./pins/latest.svg?v={int(time.time())}" '
              f'width="400" alt="{label}"/></a>\n<!-- LATEST:END -->')
     readme = ROOT / "README.md"
     s = readme.read_text(encoding="utf-8")

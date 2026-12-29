@@ -32,20 +32,20 @@
 
 </details>
 
-<img src="./pins/prompt-pinned.svg" alt="jyothir@github:~$ ls ~/repos --pinned"/>
+<img src="./pins/prompt-pinned.svg?v=3" alt="jyothir@github:~$ ls ~/repos --pinned"/>
 
 <table align="center">
   <tr>
-    <td><a href="https://github.com/jyo-coded/ZeroGravity"><img src="./pins/ZeroGravity.svg" width="400" alt="ZeroGravity"/></a></td>
-    <td><a href="https://github.com/jyo-coded/phobic"><img src="./pins/phobic.svg" width="400" alt="phobic"/></a></td>
+    <td><a href="https://github.com/jyo-coded/ZeroGravity"><img src="./pins/ZeroGravity.svg?v=3" width="400" alt="ZeroGravity"/></a></td>
+    <td><a href="https://github.com/jyo-coded/phobic"><img src="./pins/phobic.svg?v=3" width="400" alt="phobic"/></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/jyo-coded/libertas"><img src="./pins/libertas.svg" width="400" alt="libertas"/></a></td>
-    <td><a href="https://github.com/jyo-coded/MailShark"><img src="./pins/MailShark.svg" width="400" alt="MailShark"/></a></td>
+    <td><a href="https://github.com/jyo-coded/libertas"><img src="./pins/libertas.svg?v=3" width="400" alt="libertas"/></a></td>
+    <td><a href="https://github.com/jyo-coded/MailShark"><img src="./pins/MailShark.svg?v=3" width="400" alt="MailShark"/></a></td>
   </tr>
   <tr>
-    <td><a href="https://github.com/jyo-coded/Citadel"><img src="./pins/Citadel.svg" width="400" alt="Citadel"/></a></td>
-    <td><a href="https://github.com/jyo-coded/SeatRelay"><img src="./pins/SeatRelay.svg" width="400" alt="SeatRelay"/></a></td>
+    <td><a href="https://github.com/jyo-coded/Citadel"><img src="./pins/Citadel.svg?v=3" width="400" alt="Citadel"/></a></td>
+    <td><a href="https://github.com/jyo-coded/SeatRelay"><img src="./pins/SeatRelay.svg?v=3" width="400" alt="SeatRelay"/></a></td>
   </tr>
 </table>
 
@@ -53,10 +53,10 @@
 ![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=merko)
 
 ### 🔝 Latest Repo I Touched
-<img src="./pins/prompt-latest.svg" alt="jyothir@github:~$ git log -1"/>
+<img src="./pins/prompt-latest.svg?v=3" alt="jyothir@github:~$ git log -1"/>
 
 <!-- LATEST:START -->
-<a href="https://github.com/jyo-coded/phobic"><img src="./pins/latest.svg" width="400" alt="phobic"/></a>
+<a href="https://github.com/jyo-coded/phobic"><img src="./pins/latest.svg?v=1798534330" width="400" alt="phobic"/></a>
 <!-- LATEST:END -->
 
 ---
