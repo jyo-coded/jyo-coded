@@ -113,7 +113,16 @@ def card(name, lang, desc, fork):
 </svg>'''
 
 
+def prompt(cmd, w=420):
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="34" viewBox="0 0 {w} 34" font-family="{FONT}">
+<rect width="{w}" height="34" rx="6" fill="{BG}"/>
+<text x="12" y="22" font-size="14"><tspan fill="#3fb950">jyothir@github</tspan><tspan fill="{MUTED}">:~$ </tspan><tspan fill="{TEXT}">{escape(cmd)}</tspan><tspan fill="{TEXT}"> ▌<animate attributeName="opacity" values="1;1;0;0" dur="1s" repeatCount="indefinite"/></tspan></text>
+</svg>'''
+
+
 if __name__ == "__main__":
+    (ROOT / "pins" / "prompt-pinned.svg").write_text(prompt("ls ~/repos --pinned"), encoding="utf-8")
+    (ROOT / "pins" / "prompt-latest.svg").write_text(prompt("git log -1 --all-repos"), encoding="utf-8")
     out = ROOT / "pins"
     out.mkdir(exist_ok=True)
     for p in PINS:

@@ -2,7 +2,7 @@ name: update profile art
 
 on:
   schedule:
-    - cron: "17 4 * * *"   # daily at 04:17 UTC
+    - cron: "17 */3 * * *"   # every 3 hours
   workflow_dispatch:
   push:
     branches: [main]
@@ -34,10 +34,16 @@ jobs:
       - name: render heatmap
         run: python scripts/render_heatmap_svg.py
 
+      - name: latest repo card
+        env:
+          GH_PROFILE_USER: jyo-coded
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python scripts/latest_repo.py
+
       - name: commit if changed
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/contributions.json contrib-heatmap.svg
-          git diff --cached --quiet || git commit -m "chore: refresh contribution graph"
+          git add data/contributions.json contrib-heatmap.svg README.md pins/latest.svg
+          git diff --cached --quiet || git commit -m "chore: refresh contribution graph + latest repo"
           git push
