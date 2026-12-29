@@ -109,7 +109,7 @@ def card(name, lang, desc, fork):
 {lines}
 <circle cx="24" cy="{h-18}" r="5" fill="{color}"/>
 <text x="34" y="{h-14}" fill="{MUTED}" font-size="11">{lang}</text>
-<rect x="{w-84}" y="{h-32}" width="70" height="24" rx="6" fill="#238636" stroke="#2ea043"/><text x="{w-49}" y="{h-16}" fill="#ffffff" font-size="12" font-weight="600" text-anchor="middle">Open ↗</text>
+<rect x="{w-84}" y="{h-32}" width="70" height="24" rx="6" fill="#238636" stroke="#2ea043"/><text x="{w-49}" y="{h-16}" fill="#ffffff" font-size="12" font-weight="600" text-anchor="middle">Open</text>
 </svg>'''
 
 
