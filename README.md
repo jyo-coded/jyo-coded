@@ -56,7 +56,7 @@
 <img src="./pins/prompt-latest.svg?v=3" alt="jyothir@github:~$ git log -1"/>
 
 <!-- LATEST:START -->
-<a href="https://github.com/jyo-coded/phobic"><img src="./pins/latest.svg?v=1798760220" width="400" alt="phobic"/></a>
+<a href="https://github.com/jyo-coded/phobic"><img src="./pins/latest.svg?v=1798786424" width="400" alt="phobic"/></a>
 <!-- LATEST:END -->
 
 ---
